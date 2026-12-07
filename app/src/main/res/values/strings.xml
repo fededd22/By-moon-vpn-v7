@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">By Moon VPN</string>
+    <string name="brand_title">BY MOON VPN</string>
+    <string name="brand_subtitle">POWERED BY MOON</string>
+    <string name="default_profile_name">عرض يوتيوب</string>
+    <string name="status_disconnected">غير متصل</string>
+    <string name="status_connecting">جاري الاتصال بالنفق...</string>
+    <string name="status_connected">متصل بنفق آمن</string>
+    <string name="status_connection_failed">تعذّر إنشاء الاتصال</string>
+    <string name="status_permission_denied">تم إلغاء إذن الـ VPN</string>
+    <string name="action_connect">اتصال</string>
+    <string name="action_connecting">جاري الاتصال...</string>
+    <string name="action_disconnect">قطع الاتصال</string>
+    <string name="action_profile_details">تفاصيل الإعداد</string>
+    <string name="action_hide_details">إخفاء التفاصيل</string>
+    <string name="error_tun_establish_failed">تعذّر إنشاء واجهة TUN</string>
+    <string name="error_connection_generic">انقطع الاتصال بالخادم</string>
+    <string name="notification_channel_name">حالة اتصال VPN</string>
+    <string name="notification_connected_text">متصل عبر نفق By Moon VPN</string>
+    <string name="footer_engine_ready">محرك Trojan / VLESS / VMess مدمج محلياً</string>
+    <string name="label_tunnel_type">البروتوكول</string>
+    <string name="label_transport">النقل</string>
+    <string name="label_security">الأمان</string>
+    <string name="label_server">الخادم</string>
+    <string name="label_sni">SNI</string>
+    <string name="label_ws_path">مسار WebSocket</string>
+    <string name="label_ws_host">مضيف WS</string>
+    <string name="label_profile_name">اسم التكوين</string>
+    <string name="label_host">الخادم (Host)</string>
+    <string name="label_port">المنفذ (Port)</string>
+    <string name="label_uuid">UUID / كلمة المرور</string>
+    <string name="action_edit_profile">تعديل</string>
+    <string name="action_delete_profile">حذف</string>
+    <string name="action_reset_profile">استعادة الافتراضي</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+    <string name="dialog_edit_profile_title">تعديل إعدادات الخادم</string>
+    <string name="dialog_add_profile_title">إضافة تكوين جديد</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_configs">التكوينات</string>
+    <string name="nav_logs">السجل</string>
+
+    <!-- Ping -->
+    <string name="ping_label">البينج</string>
+    <string name="ping_action">فحص البينج</string>
+    <string name="ping_all_action">فحص الكل</string>
+    <string name="ping_testing">جاري القياس...</string>
+    <string name="ping_untested">غير مفحوص</string>
+    <string name="ping_timeout">تعذّر الوصول</string>
+    <string name="ping_ms_format">%d ms</string>
+
+    <!-- Import -->
+    <string name="action_import">استيراد</string>
+    <string name="import_dialog_title">استيراد تكوين (Import)</string>
+    <string name="import_dialog_subtitle">يدعم روابط VLESS و VMess و Trojan أو ملفات .moon</string>
+    <string name="import_paste_clipboard">لصق من الحافظة</string>
+    <string name="import_upload_file">رفع ملف (.moon)</string>
+    <string name="import_manual_add">إضافة يدوية</string>
+    <string name="import_text_label">ألصق الرابط أو كود .moon من الكيبورد</string>
+    <string name="import_text_placeholder">moon://... أو vless://... أو vmess://... أو trojan://...</string>
+    <string name="import_confirm_text">استيراد النص</string>
+    <string name="import_clipboard_empty">الحافظة فارغة</string>
+    <string name="import_success_count">تم استيراد %d تكوين بنجاح</string>
+    <string name="import_error_invalid">تعذّر قراءة الرابط أو الملف. تأكد من صحة ملف .moon أو صيغة VLESS / VMess / Trojan.</string>
+    <string name="import_error_file_read">تعذّر قراءة الملف المحدد</string>
+
+    <!-- Configs List -->
+    <string name="configs_header_title">التكوينات المحفوظة</string>
+    <string name="configs_count_format">%d تكوين</string>
+    <string name="configs_active_badge">نشط</string>
+    <string name="configs_empty_title">لا توجد تكوينات بعد</string>
+    <string name="configs_empty_subtitle">استورد رابط moon:// أو VLESS أو VMess أو Trojan أو ارفع ملف .moon للبدء.</string>
+    <string name="home_no_profile_title">لا يوجد تكوين نشط</string>
+    <string name="home_no_profile_subtitle">قائمة التكوينات فارغة حالياً. استورد رابطاً أو ملف .moon أو أضف تكويناً جديداً.</string>
+    <string name="configs_switch_disconnect_hint">افصل الـ VPN أولاً للتبديل أو التعديل</string>
+    <string name="delete_confirm_title">حذف التكوين</string>
+    <string name="delete_confirm_body">هل تريد حذف \"%s\" من القائمة؟</string>
+
+    <!-- Logs -->
+    <string name="logs_header_title">سجل الاتصال المباشر</string>
+    <string name="logs_filter_all">الكل</string>
+    <string name="logs_filter_connection">الاتصال</string>
+    <string name="logs_filter_errors">الأخطاء</string>
+    <string name="logs_copy">نسخ</string>
+    <string name="logs_copied">تم نسخ السجل</string>
+    <string name="logs_clear">مسح</string>
+    <string name="logs_empty_title">السجل فارغ حالياً</string>
+    <string name="logs_empty_subtitle">ستظهر هنا تفاصيل محاولات الاتصال، فحص الخادم، والبروتوكول فور بدء التشغيل.</string>
+
+    <!-- Export & Encryption -->
+    <string name="action_export">تصدير</string>
+    <string name="export_all_action">تصدير الكل</string>
+    <string name="export_dialog_title">تصدير التكوين (.moon)</string>
+    <string name="export_single_subtitle">حفظ \"%s\" كملف .moon أو نسخه كرابط</string>
+    <string name="export_multi_subtitle">حفظ %d تكوين في ملف .moon أو نسخ الروابط</string>
+    <string name="export_protection_label">اختر وضع التصدير</string>
+    <string name="export_option_locked_title">رابط Moon مشفر ومقفول</string>
+    <string name="export_option_locked_desc">تشفير AES-256 وقفل عرض الخادم والتعديل (moon://)</string>
+    <string name="export_option_unlocked_title">بدون قفل</string>
+    <string name="export_option_unlocked_desc">تصدير مفتوح قابل للعرض والتعديل والنسخ</string>
+    <string name="export_optional_password_label">كلمة مرور للقفل (اختياري)</string>
+    <string name="export_optional_password_hint">اتركه فارغاً ليفتح تلقائياً داخل التطبيق مع بقائه مقفولاً</string>
+    <string name="export_already_locked_notice">هذا التكوين مقفول مسبقاً، لذا لا يمكن تصديره بدون قفل.</string>
+    <string name="export_save_moon_file">حفظ كملف (%s)</string>
+    <string name="export_copy_moon_code">نسخ كود Moon</string>
+    <string name="export_copy_moon_locked">نسخ رابط Moon مشفر ومقفول</string>
+    <string name="export_copy_moon_unlocked">نسخ رابط Moon (بدون قفل)</string>
+    <string name="export_copy_link">نسخ الرابط الأصلي</string>
+    <string name="export_copy_links">نسخ جميع الروابط الأصلية</string>
+    <string name="export_copied_link">تم نسخ رابط التكوين إلى الحافظة</string>
+    <string name="export_copied_moon">تم نسخ كود Moon إلى الحافظة</string>
+    <string name="export_copied_moon_locked">تم نسخ رابط Moon المشفر والمقفول إلى الحافظة</string>
+    <string name="export_copied_moon_unlocked">تم نسخ رابط Moon بدون قفل إلى الحافظة</string>
+    <string name="export_file_saved">تم حفظ ملف .moon بنجاح</string>
+    <string name="export_file_failed">تعذّر حفظ الملف</string>
+    <string name="cd_export_config">تصدير التكوين</string>
+
+    <!-- Locked Config & Password Unlock -->
+    <string name="locked_badge_label">مقفول ومشفر</string>
+    <string name="locked_server_hidden">خادم مشفر (مقفول)</string>
+    <string name="locked_value_masked">•••••••• (مقفول ومشفر)</string>
+    <string name="locked_edit_disabled_hint">التكوين مقفول ولا يمكن تعديله</string>
+    <string name="unlock_dialog_title">تكوين محمي بكلمة مرور</string>
+    <string name="unlock_dialog_subtitle">أدخل كلمة المرور لفك تشفير رابط أو ملف Moon واستيراده</string>
+    <string name="unlock_password_label">كلمة المرور</string>
+    <string name="unlock_wrong_password">كلمة المرور غير صحيحة، حاول مرة أخرى</string>
+    <string name="unlock_confirm_action">فك التشفير والاستيراد</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_moon_emblem">شعار BY MOON VPN</string>
+    <string name="cd_connect_icon">بدء الاتصال</string>
+    <string name="cd_disconnect_icon">قطع الاتصال</string>
+    <string name="cd_shield_status">حالة الاتصال</string>
+    <string name="cd_profile_toggle">عرض أو إخفاء تفاصيل الملف الشخصي</string>
+    <string name="cd_ping_button">قياس سرعة الاستجابة</string>
+    <string name="cd_edit_config">تعديل التكوين</string>
+    <string name="cd_delete_config">حذف التكوين</string>
+</resources>
