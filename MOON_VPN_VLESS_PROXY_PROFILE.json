@@ -1,0 +1,21 @@
+{
+  "type": "VLESS",
+  "name": "free net moon(work)newproxy",
+  "vlessTunnelConfig": {
+    "v2rayConfig": {
+      "host": "google.com",
+      "port": 443,
+      "uuid": "d2cb8181-233c-4d18-9972-8a1b04db0044",
+      "serverNameIndication": "geo0.ggpht.com",
+      "wsPath": "/by_moon",
+      "wsHeaderHost": "gcp5-moon-panel-738525337195.europe-west2.run.app"
+    },
+    "injectConfig": {
+      "enabled": true,
+      "mode": "PROXY",
+      "serverNameIndication": "yt3.ggpht.com",
+      "proxyHost": "157.240.0.38",
+      "payload": "CONNECT geo0.ggpht.com:443 HTTP/1.1[crlf]x-connected-to: 31.13.89.207[crlf]proxy-connection: keep-alive[crlf]connection: keep-alive[crlf]user-agent: FBAV/0.0[crlf]x-iorg-bsid: @by_moon[crlf][crlf]"
+    }
+  }
+}
